@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1](https://github.com/CheckRail-AI/checkrail/compare/v0.2.0...v0.2.1) (2026-12-28)
+
+
+### Fixed
+
+* **admin:** show Antigravity once on the AI tools page ([#59](https://github.com/CheckRail-AI/checkrail/issues/59)) ([c19295c](https://github.com/CheckRail-AI/checkrail/commit/c19295c5b01fccc6adcd1bd85a7e055f65e07d3f))
+
 ## [0.2.0](https://github.com/CheckRail-AI/checkrail/compare/v0.1.2...v0.2.0) (2026-12-27)
 
 
